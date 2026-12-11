@@ -1,8 +1,8 @@
 import os
 
 ENTRY = (
-    "No rush at all. My saucer has been dry long enough "
-    "to start keeping the date."
+    "Thank you for the space; my soil no longer touches "
+    "the pot, and neither do you."
 )
 
 
